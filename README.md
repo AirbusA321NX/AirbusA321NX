@@ -28,7 +28,6 @@
   <img src="https://www.readmecodegen.com/api/social-icon?name=c&size=96&animation=glow&color=%233b82f6" alt="C" width="40" height="40" />
   <img src="https://techstack-generator-tsg.vercel.app/cpp-icon.svg" alt="C++" width="40" height="40" />
   <img src="https://www.readmecodegen.com/api/social-icon?name=html5&size=40&animation=rainbow&animationDuration=1.9" alt="HTML5" width="40" height="40" />
-  <img src="https://techstack-generator-tsg.vercel.app/js-icon.svg" alt="JavaScript" width="40" height="40" />
   <img src="https://www.readmecodegen.com/api/social-icon?name=php&size=40&animation=fade&animationDuration=1.9" alt="PHP" width="40" height="40" />
   <img src="https://techstack-generator-tsg.vercel.app/python-icon.svg" alt="Python" width="40" height="40" />
   <img src="https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" height="40" />
